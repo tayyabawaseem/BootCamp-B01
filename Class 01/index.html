@@ -1,0 +1,110 @@
+<!-- 1) < > => Tag (angle brackets jo tag ko define kartay hain) -->
+
+<!-- 2) p, h1, img etc => Elements (HTML elements hotay hain) -->
+
+<!-- 3) alt, width, height, class, id etc => Attributes (element ki extra information) -->
+
+<!-- 4) Comment shortcut => Ctrl + / (code ko comment karne ka shortcut) -->
+
+<!-- 5) title tag => Browser tab me jo text show hota hai -->
+
+<!-- 6) html tag => Root element (poori HTML file ka main parent tag) -->
+
+<!-- 7) head tag => File linkings aur meta information ke liye hota hai (CSS, JS, fonts etc) -->
+
+<!-- 8) body tag => Webpage ka visible content body me hota hai (jo user dekh sakta hai) -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title> <!-- This shows on browser tab -->
+</head>
+
+<body>
+
+    <!-- ================= Heading Tags ================= -->
+    <h1>This is a heading 1</h1>
+    <h2>This is a heading 2</h2>
+    <h3>This is a heading 3</h3>
+    <h4>This is a heading 4</h4>
+    <h5>This is a heading 5</h5>
+    <h6>This is a heading 6</h6>
+
+    <!-- ================= Paragraph ================= -->
+    <p>This is a paragraph.</p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur <br />
+        adipisicing elit.
+        <hr> <!-- Horizontal line -->
+        <img src="https://img.freepik.com/premium-vector/blue-car-flat-style-illustration-isolated-white-background_108231-795.jpg?semt=ais_user_personalization&w=740&q=80"
+            alt="Car illustration" width="300">
+    </p>
+
+    <!-- Local image example -->
+    <img src="images/car.jfif" alt="Car image" width="400" height="400">
+
+    <!-- ================= Links ================= -->
+    <a href="https://www.google.com" target="_blank">Visit Google</a> <br>
+    <a href="https://www.facebook.com">Visit Facebook</a>
+
+    <!-- ================= Ordered List ================= -->
+    <ol>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+
+    <!-- ================= Unordered List ================= -->
+    <ul>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ul>
+
+    <!-- ================= Table ================= -->
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+            <th>Country</th>
+        </tr>
+        <tr>
+            <td>John Doe</td>
+            <td>30</td>
+            <td>New York</td>
+            <td>USA</td>
+        </tr>
+        <tr>
+            <td>Jane Smith</td>
+            <td>25</td>
+            <td>Los Angeles</td>
+            <td>USA</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- ================= Form ================= -->
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <!-- ================= Video ================= -->
+    <video width="320" height="240" controls autoplay>
+        <source src="images/Plant.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+</body>
+
+</html>
