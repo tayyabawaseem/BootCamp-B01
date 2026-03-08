@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Naming Rules Chart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #4CAF50;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    td.correct {
+      color: green;
+      font-weight: bold;
+    }
+    td.wrong {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript Naming Rules</h1>
+
+  <table>
+    <tr>
+      <th>Rule</th>
+      <th>Explanation</th>
+      <th>Example (✅ Correct)</th>
+      <th>Example (❌ Wrong)</th>
+    </tr>
+    <tr>
+      <td>Letters, digits, $, _ allowed</td>
+      <td>Variable/function me letters, numbers, $ aur _ use kar sakte hain</td>
+      <td class="correct">let name;<br>let $price;<br>let _count;</td>
+      <td class="wrong">let @price;</td>
+    </tr>
+    <tr>
+      <td>Cannot start with a number</td>
+      <td>Variable/function ka first character number nahi ho sakta</td>
+      <td class="correct">let age1;</td>
+      <td class="wrong">let 1age;</td>
+    </tr>
+    <tr>
+      <td>No spaces allowed</td>
+      <td>Variable/function name me space nahi ho sakta</td>
+      <td class="correct">let userName;</td>
+      <td class="wrong">let user name;</td>
+    </tr>
+    <tr>
+      <td>Case sensitive</td>
+      <td>name aur Name alag hain</td>
+      <td class="correct">let Name;<br>let name;</td>
+      <td class="wrong">let Name = 5; let name = 10;</td>
+    </tr>
+    <tr>
+      <td>Cannot use reserved words</td>
+      <td>JS ke predefined keywords use nahi kar sakte</td>
+      <td class="correct">let user;</td>
+      <td class="wrong">let for = 5;</td>
+    </tr>
+    <tr>
+      <td>CamelCase recommended</td>
+      <td>Multiple words ke liye first word lowercase aur next word capital</td>
+      <td class="correct">let userName;<br>function calculateSum() {}</td>
+      <td class="wrong">let username;</td>
+    </tr>
+    <tr>
+      <td>Constants in UPPERCASE</td>
+      <td>Constants ke liye uppercase use karna best practice hai</td>
+      <td class="correct">const PI = 3.14;</td>
+      <td class="wrong">const pi = 3.14;</td>
+    </tr>
+    <tr>
+      <td>Descriptive names</td>
+      <td>Variable/function ka naam samajh aane wala ho</td>
+      <td class="correct">let score;</td>
+      <td class="wrong">let s;</td>
+    </tr>
+  </table>
+
+</body>
+</html>

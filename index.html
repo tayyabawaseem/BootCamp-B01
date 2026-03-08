@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+      <style>
+  #draggable, #draggable2 { border: 1px solid #ccc; width: 100px; height: 100px; padding: 0.5em; float: left; margin: 0 10px 10px 0; }
+  </style>
+  
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+    
+
+    <div id="draggable" class="ui-widget-content"  >
+  <p data-aos="flip" >Revert the original</p>
+</div>
+ 
+<div id="draggable2" class="ui-widget-content">
+  <p>Revert the helper</p>
+</div>
+
+<div data-aos="fade-up">
+  <h2>Fade Up Animation</h2>
+  <p>This content will fade up as you scroll down.</p>
+  </div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+    <script>
+
+        // if-else statement in JavaScript
+       // var marks = 8;
+        //if(marks >= 80) {
+        //    alert("You got an A grade.");
+        //} else if(marks >= 70) {
+        //    alert("You got a B grade.");
+       // } else {
+          //  alert("You are below B grade.");
+      //  }   
+
+        // switch statement in JavaScript
+      /*  var day = 8;
+        switch(day) {
+            case 1:
+                alert("Monday");
+                break;
+            case 2:
+                alert("Tuesday");
+                break;
+            case 3:
+                alert("Wednesday");
+                break;
+            case 4:
+                alert("Thursday");
+                break;
+            case 5:
+                alert("Friday");
+                break;
+            case 6:
+                alert("Saturday");
+                break;
+            case 7:
+                alert("Sunday");
+                break;
+            default:
+                alert("Invalid day.");
+        }*/
+
+        //loop in JavaScript
+       /* for(let i = 1; i <= 10; i++) {
+            console.log("Iteration: " + i);
+        }
+
+        // while loop in JavaScript
+        let count = 1;
+        while(count <= 5) {
+            console.log("Count: " + count);
+            count++;
+        }
+
+        // do-while loop in JavaScript
+        let num = 1;
+        do {
+            console.log("Number: " + num);
+            num++;
+        } while(num <= 5);
+
+        // function in JavaScript
+        function greet(name) {
+            return "Welcome, " + name + "!";
+        }
+
+      alert(greet("JS"));
+
+      function add(a, b , c) {
+          return a + b + c;
+      }
+
+      alert(add(5, 10, 15));
+
+      //array in JavaScript
+        let fruits = ["Apple", "Banana", "Cherry" ,"Mango" ,"Orange"];
+        console.log(fruits[2]); // Output: Apple
+        console.log(fruits.length); // Output: 3
+         $( function() {
+    $( "#draggable" ).draggable({ revert: true });
+    $( "#draggable2" ).draggable({ revert: true, helper: "clone" });
+  } ); */
+
+
+    </script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0-beta/jquery.min.js" integrity="sha512-qFOQ9YFAeGj1gDOuUD61g3D+tLDv3u1ECYWqT82WQoaWrOhAY+5mRMTTVsQdWutbA5FORCnkEPEgU0OF8IzGvA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="Class 04/jquery-ui-1.14.2.custom/jquery-ui.min.js"></script>
+</body>
+</html>
